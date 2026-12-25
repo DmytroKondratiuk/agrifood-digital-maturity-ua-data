@@ -1,10 +1,10 @@
 # Пошарова діагностика цифрової зрілості агропродовольчої системи України: дані
 
-<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25632997.svg)](https://doi.org/10.5281/zenodo.25632997)
 
 [English](README.md) | **Українська**
 
-<!-- Просимо цитувати цей пакет: https://doi.org/10.5281/zenodo.XXXXXXX -->
+Просимо цитувати цей пакет: https://doi.org/10.5281/zenodo.25632997
 
 Дані до статті
 

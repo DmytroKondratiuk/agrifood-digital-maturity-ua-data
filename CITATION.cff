@@ -16,7 +16,7 @@ authors:
 version: 1.0.0
 license: CC-BY-4.0
 repository-code: "https://github.com/DmytroKondratiuk/agrifood-digital-maturity-ua-data"
-# doi: "10.5281/zenodo.XXXXXXX"   # Zenodo concept DOI (all versions)
+doi: "10.5281/zenodo.25632997"   # Zenodo concept DOI (all versions)
 keywords:
   - digital maturity
   - agri-food system

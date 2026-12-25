@@ -1,10 +1,10 @@
 # Layer-based digital maturity diagnosis of Ukraine's agri-food system: data
 
-<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25632997.svg)](https://doi.org/10.5281/zenodo.25632997)
 
 **English** | [Українська](README.uk.md)
 
-<!-- Please cite this package: https://doi.org/10.5281/zenodo.XXXXXXX -->
+Please cite this package: https://doi.org/10.5281/zenodo.25632997
 
 Data for the paper
 
