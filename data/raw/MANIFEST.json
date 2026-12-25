@@ -1,0 +1,169 @@
+{
+  "source": "State Statistics Service of Ukraine (Derzhstat), SDMX 3.0 API, agency SSSU",
+  "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+  "downloaded": "2026-12-25",
+  "files": [
+    {
+      "file": "CAP_INV_UAH_software.csv",
+      "dataset": "SSSU:DF_CAPITAL_INVESTMENTS_A(3.0.1)",
+      "dataset_updated": "31.07.2026",
+      "rows": 46,
+      "bytes": 58358,
+      "sha256": "9d17b15ea1f596f9365c9d56ac97175cfc1e5d97b18c070130bf834ce13a2b32",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_CAPITAL_INVESTMENTS_A/~/CAP_INV_UAH.*.UA00000000000000000.ASST_TYPE+_T._T+INTANG_ASSET_PURCH_SOFT.A+C10-C12._T.A"
+    },
+    {
+      "file": "IFS_MAC_EQU_TEX_NR_INN_EQUIP.csv",
+      "dataset": "SSSU:DF_AGR_MACHINERY_AVAILABILITY(9.0.1)",
+      "dataset_updated": "03.06.2026",
+      "rows": 20,
+      "bytes": 42215,
+      "sha256": "b4b18228c3c24636f5af3285b5071237542616094b12ec3652a8a04020a5c966",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_AGR_MACHINERY_AVAILABILITY/~/IFS_MAC_EQU_TEX_NR.UA00000000000000000.INN_EQUIP.*.*.A"
+    },
+    {
+      "file": "ISOC_ENT_ICTT2_SH.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 20,
+      "bytes": 13391,
+      "sha256": "f2268b0f28bed4c2936cd180e6e2b9db24463a741c5aeeadc2e0ab303ece4585",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/ISOC_ENT_ICTT2_SH.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_AI_TECHNOLOGIES.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 238,
+      "bytes": 168488,
+      "sha256": "b991ef3042ddefcacb700dc55f3449a4341f67d5028d2bb611ba465d7309288b",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_AI_TECHNOLOGIES.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_BASIC_DIGITAL.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 6,
+      "bytes": 3948,
+      "sha256": "9d94236733857518fbd3a08382c449c0eec57ad664e7295b4f653d548af9ba2f",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_BASIC_DIGITAL.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_BI.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 6,
+      "bytes": 3876,
+      "sha256": "2555ebf4faeef5a033f52c462f879c1b26efeccf8409319f8e3772eacc28286f",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_BI.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_BIGDATA.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 166,
+      "bytes": 110730,
+      "sha256": "9dc5912ae12212595db060a4958833a9b8ce1ac5beb75b7fba9c7c04370fa82e",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_BIGDATA.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_CLOUD.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 194,
+      "bytes": 131904,
+      "sha256": "641a3506fbcfd5a0ea609f70c097e5dfec0cad01a154c0a3b2b04a8f41d61c86",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_CLOUD.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_CRM_SOFTWARE.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 36,
+      "bytes": 26106,
+      "sha256": "796a30d014fa752bf90737ce3477532614ae70a5cd33f809168ed6c1b848bb33",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_CRM_SOFTWARE.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_ERP_SOFTWARE.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 16,
+      "bytes": 11117,
+      "sha256": "6b9129649facb84a11aee682bd329f9b5963e1caf73884131016413492866bdc",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_ERP_SOFTWARE.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_EXCHANG_DATA.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 6,
+      "bytes": 3942,
+      "sha256": "d2b3dc25d04feae26f6705520afbe034d5b636643992e47095ab63b137b799f5",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_EXCHANG_DATA.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_HAVE_DOCUMENT.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 40,
+      "bytes": 29697,
+      "sha256": "bfd67288a688df14b05a8a2e227fb76c1d8dc848797df22ba1c236f75df504e5",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_HAVE_DOCUMENT.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_ICT.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 14,
+      "bytes": 9362,
+      "sha256": "0566f37f8c80cea58217f2cb8dcf705dc20c62527f374efd3c9847613ba41f5f",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_ICT.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_INTERNET_THINGS.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 80,
+      "bytes": 60593,
+      "sha256": "ba475a664b9982a2422ccdaedc26597b9293e594154c939bddf495cc8e17ab7b",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_INTERNET_THINGS.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_INV.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 42,
+      "bytes": 27828,
+      "sha256": "1fb5ea861b3d64526cb954691f9b152bdc366046b7b949af3e5d49fb7b13f155",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_INV.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_MOBILE_TELEPHONE.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 10,
+      "bytes": 7510,
+      "sha256": "fe89fbe4b11913f83c0f4464c466744d1183e8ab87cc93b8d59be4b27d377248",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_MOBILE_TELEPHONE.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_ENTRP_WEBSITE.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 18,
+      "bytes": 11776,
+      "sha256": "a32b86a70149eb32b8ff38bc0c6c7e8dd0e101a0402d26815aaa6fd7c7224d74",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_ENTRP_WEBSITE.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    },
+    {
+      "file": "SH_NMBR_ECOMMERCE.csv",
+      "dataset": "SSSU:DF_INFORM_COMMUN_TECH_ENTRP(10.0.0)",
+      "dataset_updated": "16.09.2026",
+      "rows": 128,
+      "bytes": 84575,
+      "sha256": "4b990ca582703362f562aa949d4533c90ca915f8ded185bcebcfeefa0d5c2f25",
+      "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_INFORM_COMMUN_TECH_ENTRP/~/SH_NMBR_ECOMMERCE.UA00000000000000000.*.*._T.C10-C12+_T.A"
+    }
+  ]
+}

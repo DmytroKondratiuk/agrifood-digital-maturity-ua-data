@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these data or the workbook, please cite the paper (preferred-citation) and this package."
+type: dataset
+title: "Layer-based digital maturity diagnosis of Ukraine's agri-food system: data"
+abstract: >-
+  Data for the paper "Layer-based digital maturity diagnosis of Ukraine's agri-food system". The package contains
+  unchanged API responses of the State Statistics Service of Ukraine (use of information and communication
+  technologies in enterprises, 2018-2026, for all surveyed enterprises and for food processing; use of innovative
+  machinery in agriculture, 2025; capital investment in software) and an Excel workbook with the tables and
+  figures of the paper, in which the derived values are live formulas.
+authors:
+  - family-names: Kondratiuk
+    given-names: Dmytro
+    orcid: "https://orcid.org/0009-0004-7220-3568"
+    affiliation: "Polissia National University, Zhytomyr, Ukraine"
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/DmytroKondratiuk/agrifood-digital-maturity-ua-data"
+# doi: "10.5281/zenodo.XXXXXXX"   # Zenodo concept DOI (all versions)
+keywords:
+  - digital maturity
+  - agri-food system
+  - food processing
+  - ICT usage in enterprises
+  - official statistics
+  - Ukraine
+preferred-citation:
+  type: article
+  title: "Layer-based digital maturity diagnosis of Ukraine's agri-food system"
+  authors:
+    - family-names: Kondratiuk
+      given-names: Dmytro
+      orcid: "https://orcid.org/0009-0004-7220-3568"
